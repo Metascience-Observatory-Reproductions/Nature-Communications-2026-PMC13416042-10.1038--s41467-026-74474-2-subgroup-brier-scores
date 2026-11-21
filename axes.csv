@@ -1,0 +1,21 @@
+panel,measure,tick_x_pt,tick_label
+a,Brier score,272.944,0.15
+a,Brier score,298.058,0.2
+a,Brier score,323.173,0.25
+a,Brier score,348.288,0.3
+a,C-index,123.961,0.6
+a,C-index,139.378,0.7
+a,C-index,154.795,0.8
+a,C-index,170.213,0.9
+a,C-index,185.629,1
+a,C-index,201.047,1.1
+b,Brier score,281.731,0.15
+b,Brier score,307.283,0.2
+b,Brier score,332.836,0.25
+b,Brier score,358.389,0.3
+b,C-index,122.568,0.6
+b,C-index,138.029,0.7
+b,C-index,153.490,0.8
+b,C-index,168.952,0.9
+b,C-index,184.414,1
+b,C-index,199.874,1.1

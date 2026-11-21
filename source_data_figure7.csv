@@ -1,0 +1,153 @@
+sheet,cell,row_label,column,value
+Figure7_DFS_BrierScore,B2,I-II stage,Brier_Score,0.222
+Figure7_DFS_BrierScore,B3,III stage,Brier_Score,0.235
+Figure7_DFS_BrierScore,B4,IV stage,Brier_Score,0.21
+Figure7_DFS_BrierScore,B5,LUAD,Brier_Score,0.19
+Figure7_DFS_BrierScore,B6,LUSC,Brier_Score,0.22
+Figure7_DFS_BrierScore,B7,Male,Brier_Score,0.215
+Figure7_DFS_BrierScore,B8,Female,Brier_Score,0.225
+Figure7_DFS_BrierScore,B9,Smoker,Brier_Score,0.23
+Figure7_DFS_BrierScore,B10,Non-smoker,Brier_Score,0.22
+Figure7_DFS_BrierScore,B11,Age < 60,Brier_Score,0.2
+Figure7_DFS_BrierScore,B12,Age ≥60,Brier_Score,0.245
+Figure7_DFS_BrierScore,B13,Overall model,Brier_Score,0.216
+Figure7_DFS_Cindex,B2,I-II stage,C_index,0.725
+Figure7_DFS_Cindex,C2,I-II stage,CI_lower,0.7
+Figure7_DFS_Cindex,D2,I-II stage,CI_upper,0.75
+Figure7_DFS_Cindex,B3,III stage,C_index,0.717
+Figure7_DFS_Cindex,C3,III stage,CI_lower,0.69
+Figure7_DFS_Cindex,D3,III stage,CI_upper,0.74
+Figure7_DFS_Cindex,B4,IV stage,C_index,0.756
+Figure7_DFS_Cindex,C4,IV stage,CI_lower,0.73
+Figure7_DFS_Cindex,D4,IV stage,CI_upper,0.78
+Figure7_DFS_Cindex,B5,LUAD,C_index,0.738
+Figure7_DFS_Cindex,C5,LUAD,CI_lower,0.72
+Figure7_DFS_Cindex,D5,LUAD,CI_upper,0.755
+Figure7_DFS_Cindex,B6,LUSC,C_index,0.715
+Figure7_DFS_Cindex,C6,LUSC,CI_lower,0.7
+Figure7_DFS_Cindex,D6,LUSC,CI_upper,0.735
+Figure7_DFS_Cindex,B7,Male,C_index,0.74
+Figure7_DFS_Cindex,C7,Male,CI_lower,0.73
+Figure7_DFS_Cindex,D7,Male,CI_upper,0.75
+Figure7_DFS_Cindex,B8,Female,C_index,0.73
+Figure7_DFS_Cindex,C8,Female,CI_lower,0.71
+Figure7_DFS_Cindex,D8,Female,CI_upper,0.745
+Figure7_DFS_Cindex,B9,Smoker,C_index,0.725
+Figure7_DFS_Cindex,C9,Smoker,CI_lower,0.715
+Figure7_DFS_Cindex,D9,Smoker,CI_upper,0.735
+Figure7_DFS_Cindex,B10,Non-smoker,C_index,0.74
+Figure7_DFS_Cindex,C10,Non-smoker,CI_lower,0.725
+Figure7_DFS_Cindex,D10,Non-smoker,CI_upper,0.755
+Figure7_DFS_Cindex,B11,Age < 60,C_index,0.75
+Figure7_DFS_Cindex,C11,Age < 60,CI_lower,0.73
+Figure7_DFS_Cindex,D11,Age < 60,CI_upper,0.77
+Figure7_DFS_Cindex,B12,Age ≥60,C_index,0.71
+Figure7_DFS_Cindex,C12,Age ≥60,CI_lower,0.705
+Figure7_DFS_Cindex,D12,Age ≥60,CI_upper,0.73
+Figure7_DFS_Cindex,B13,Overall model,C_index,0.756
+Figure7_DFS_Cindex,C13,Overall model,CI_lower,0.703
+Figure7_DFS_Cindex,D13,Overall model,CI_upper,0.82
+Figure7_DFS_HazardRatio,B2,IV stage vs I-II stage,Hazard_Ratio,1.7
+Figure7_DFS_HazardRatio,C2,IV stage vs I-II stage,CI_Lower,1.5
+Figure7_DFS_HazardRatio,D2,IV stage vs I-II stage,CI_Upper,1.9
+Figure7_DFS_HazardRatio,E2,IV stage vs I-II stage,Wald_P,0.0007
+Figure7_DFS_HazardRatio,B3,III stage vs I-II stage,Hazard_Ratio,1.5
+Figure7_DFS_HazardRatio,C3,III stage vs I-II stage,CI_Lower,1.3
+Figure7_DFS_HazardRatio,D3,III stage vs I-II stage,CI_Upper,1.7
+Figure7_DFS_HazardRatio,E3,III stage vs I-II stage,Wald_P,0.002
+Figure7_DFS_HazardRatio,B4,IV stage vs III stage,Hazard_Ratio,1.25
+Figure7_DFS_HazardRatio,C4,IV stage vs III stage,CI_Lower,1.1
+Figure7_DFS_HazardRatio,D4,IV stage vs III stage,CI_Upper,1.4
+Figure7_DFS_HazardRatio,E4,IV stage vs III stage,Wald_P,0.04
+Figure7_DFS_HazardRatio,B5,LUAD vs LUSC,Hazard_Ratio,1.4
+Figure7_DFS_HazardRatio,C5,LUAD vs LUSC,CI_Lower,1.3
+Figure7_DFS_HazardRatio,D5,LUAD vs LUSC,CI_Upper,1.6
+Figure7_DFS_HazardRatio,E5,LUAD vs LUSC,Wald_P,0.005
+Figure7_DFS_HazardRatio,B6,Male vs Female,Hazard_Ratio,1.3
+Figure7_DFS_HazardRatio,C6,Male vs Female,CI_Lower,1.2
+Figure7_DFS_HazardRatio,D6,Male vs Female,CI_Upper,1.45
+Figure7_DFS_HazardRatio,E6,Male vs Female,Wald_P,0.012
+Figure7_DFS_HazardRatio,B7,Smoker vs Non-smoker,Hazard_Ratio,1.25
+Figure7_DFS_HazardRatio,C7,Smoker vs Non-smoker,CI_Lower,1.2
+Figure7_DFS_HazardRatio,D7,Smoker vs Non-smoker,CI_Upper,1.4
+Figure7_DFS_HazardRatio,E7,Smoker vs Non-smoker,Wald_P,0.03
+Figure7_DFS_HazardRatio,B8,Age ≥60,Hazard_Ratio,1.5
+Figure7_DFS_HazardRatio,C8,Age ≥60,CI_Lower,1.4
+Figure7_DFS_HazardRatio,D8,Age ≥60,CI_Upper,1.7
+Figure7_DFS_HazardRatio,E8,Age ≥60,Wald_P,0.0014
+Figure7_OS_BrierScore,B2,I-II stage,Brier_Score,0.206218
+Figure7_OS_BrierScore,B3,III stage,Brier_Score,0.24655
+Figure7_OS_BrierScore,B4,IV stage,Brier_Score,0.23124
+Figure7_OS_BrierScore,B5,LUAD,Brier_Score,0.221906
+Figure7_OS_BrierScore,B6,LUSC,Brier_Score,0.190921
+Figure7_OS_BrierScore,B7,Male,Brier_Score,0.19092
+Figure7_OS_BrierScore,B8,Female,Brier_Score,0.184066
+Figure7_OS_BrierScore,B9,Smoker,Brier_Score,0.240632
+Figure7_OS_BrierScore,B10,Non-smoker,Brier_Score,0.222078
+Figure7_OS_BrierScore,B11,Age < 60,Brier_Score,0.229565
+Figure7_OS_BrierScore,B12,Age ≥60,Brier_Score,0.181441
+Figure7_OS_BrierScore,B13,Overall model,Brier_Score,0.202
+Figure7_OS_Cindex,B2,I-II stage,C_index,0.754908
+Figure7_OS_Cindex,C2,I-II stage,CI_lower,0.744908
+Figure7_OS_Cindex,D2,I-II stage,CI_upper,0.774908
+Figure7_OS_Cindex,B3,III stage,C_index,0.840143
+Figure7_OS_Cindex,C3,III stage,CI_lower,0.790143
+Figure7_OS_Cindex,D3,III stage,CI_upper,0.890143
+Figure7_OS_Cindex,B4,IV stage,C_index,0.796399
+Figure7_OS_Cindex,C4,IV stage,CI_lower,0.746399
+Figure7_OS_Cindex,D4,IV stage,CI_upper,0.846399
+Figure7_OS_Cindex,B5,LUAD,C_index,0.769732
+Figure7_OS_Cindex,C5,LUAD,CI_lower,0.719732
+Figure7_OS_Cindex,D5,LUAD,CI_upper,0.819732
+Figure7_OS_Cindex,B6,LUSC,C_index,0.711204
+Figure7_OS_Cindex,C6,LUSC,CI_lower,0.681204
+Figure7_OS_Cindex,D6,LUSC,CI_upper,0.731204
+Figure7_OS_Cindex,B7,Male,C_index,0.701199
+Figure7_OS_Cindex,C7,Male,CI_lower,0.651199
+Figure7_OS_Cindex,D7,Male,CI_upper,0.731199
+Figure7_OS_Cindex,B8,Female,C_index,0.691617
+Figure7_OS_Cindex,C8,Female,CI_lower,0.671617
+Figure7_OS_Cindex,D8,Female,CI_upper,0.711617
+Figure7_OS_Cindex,B9,Smoker,C_index,0.823235
+Figure7_OS_Cindex,C9,Smoker,CI_lower,0.773235
+Figure7_OS_Cindex,D9,Smoker,CI_upper,0.873235
+Figure7_OS_Cindex,B10,Non-smoker,C_index,0.770223
+Figure7_OS_Cindex,C10,Non-smoker,CI_lower,0.720223
+Figure7_OS_Cindex,D10,Non-smoker,CI_upper,0.820223
+Figure7_OS_Cindex,B11,Age < 60,C_index,0.791615
+Figure7_OS_Cindex,C11,Age < 60,CI_lower,0.741615
+Figure7_OS_Cindex,D11,Age < 60,CI_upper,0.841615
+Figure7_OS_Cindex,B12,Age ≥60,C_index,0.684117
+Figure7_OS_Cindex,C12,Age ≥60,CI_lower,0.664117
+Figure7_OS_Cindex,D12,Age ≥60,CI_upper,0.704117
+Figure7_OS_Cindex,B13,Overall model,C_index,0.78
+Figure7_OS_Cindex,C13,Overall model,CI_lower,0.72
+Figure7_OS_Cindex,D13,Overall model,CI_upper,0.832
+Figure7_OS_HazardRatio,B2,IV stage vs I-II stage,Hazard_Ratio,1.83727
+Figure7_OS_HazardRatio,C2,IV stage vs I-II stage,CI_Lower,1.52
+Figure7_OS_HazardRatio,D2,IV stage vs I-II stage,CI_Upper,2.22
+Figure7_OS_HazardRatio,E2,IV stage vs I-II stage,Wald_P,0.0004
+Figure7_OS_HazardRatio,B3,III stage vs I-II stage,Hazard_Ratio,1.624
+Figure7_OS_HazardRatio,C3,III stage vs I-II stage,CI_Lower,1.31
+Figure7_OS_HazardRatio,D3,III stage vs I-II stage,CI_Upper,2.01
+Figure7_OS_HazardRatio,E3,III stage vs I-II stage,Wald_P,0.003
+Figure7_OS_HazardRatio,B4,IV stage vs III stage,Hazard_Ratio,1.505997
+Figure7_OS_HazardRatio,C4,IV stage vs III stage,CI_Lower,1.19
+Figure7_OS_HazardRatio,D4,IV stage vs III stage,CI_Upper,1.89
+Figure7_OS_HazardRatio,E4,IV stage vs III stage,Wald_P,0.021
+Figure7_OS_HazardRatio,B5,LUAD vs LUSC,Hazard_Ratio,1.399329
+Figure7_OS_HazardRatio,C5,LUAD vs LUSC,CI_Lower,1.1
+Figure7_OS_HazardRatio,D5,LUAD vs LUSC,CI_Upper,1.77
+Figure7_OS_HazardRatio,E5,LUAD vs LUSC,Wald_P,0.0036
+Figure7_OS_HazardRatio,B6,Male vs Female,Hazard_Ratio,1.278009
+Figure7_OS_HazardRatio,C6,Male vs Female,CI_Lower,1.08
+Figure7_OS_HazardRatio,D6,Male vs Female,CI_Upper,1.5
+Figure7_OS_HazardRatio,E6,Male vs Female,Wald_P,0.012
+Figure7_OS_HazardRatio,B7,Smoker vs Non-smoker,Hazard_Ratio,1.372997
+Figure7_OS_HazardRatio,C7,Smoker vs Non-smoker,CI_Lower,1.12
+Figure7_OS_HazardRatio,D7,Smoker vs Non-smoker,CI_Upper,1.68
+Figure7_OS_HazardRatio,E7,Smoker vs Non-smoker,Wald_P,0.005
+Figure7_OS_HazardRatio,B8,Age ≥60,Hazard_Ratio,1.3042
+Figure7_OS_HazardRatio,C8,Age ≥60,CI_Lower,1.12
+Figure7_OS_HazardRatio,D8,Age ≥60,CI_Upper,1.51
+Figure7_OS_HazardRatio,E8,Age ≥60,Wald_P,0.0008

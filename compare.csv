@@ -1,0 +1,67 @@
+source,cell,subgroup,quantity,stream_position,published,generated,diff
+Source Data Figure7_OS_BrierScore,B2,I-II stage,Brier score,0,0.206218,0.20621780831931538,1.92e-07
+Source Data Figure7_OS_BrierScore,B3,III stage,Brier score,1,0.24655,0.24655000144869413,-1.45e-09
+Source Data Figure7_OS_BrierScore,B4,IV stage,Brier score,2,0.23124,0.23123957592679836,4.24e-07
+Source Data Figure7_OS_BrierScore,B5,LUAD,Brier score,3,0.221906,0.22190609389379257,-9.39e-08
+Source Data Figure7_OS_BrierScore,B6,LUSC,Brier score,4,0.190921,0.19092130483097056,-3.05e-07
+Source Data Figure7_OS_BrierScore,B7,Male,Brier score,5,0.19092,0.19091961642353417,3.84e-07
+Source Data Figure7_OS_BrierScore,B8,Female,Brier score,6,0.184066,0.18406585285177396,1.47e-07
+Source Data Figure7_OS_BrierScore,B9,Smoker,Brier score,7,0.240632,0.24063233020424546,-3.30e-07
+Source Data Figure7_OS_BrierScore,B10,Non-smoker,Brier score,8,0.222078,0.22207805082202461,-5.08e-08
+Source Data Figure7_OS_BrierScore,B11,Age < 60,Brier score,9,0.229565,0.22956508044572319,-8.04e-08
+Source Data Figure7_OS_BrierScore,B12,Age >= 60,Brier score,10,0.181441,0.18144091460070616,8.54e-08
+Source Data Figure7_OS_Cindex,B2,I-II stage,C-index,0,0.754908,0.7549080237694724,-2.38e-08
+Source Data Figure7_OS_Cindex,B3,III stage,C-index,1,0.840143,0.8401428612819831,1.39e-07
+Source Data Figure7_OS_Cindex,B4,IV stage,C-index,2,0.796399,0.796398788362281,2.12e-07
+Source Data Figure7_OS_Cindex,B5,LUAD,C-index,3,0.769732,0.7697316968394072,3.03e-07
+Source Data Figure7_OS_Cindex,B6,LUSC,C-index,4,0.711204,0.7112037280884872,2.72e-07
+Source Data Figure7_OS_Cindex,B7,Male,C-index,5,0.701199,0.7011989040672405,9.59e-08
+Source Data Figure7_OS_Cindex,B8,Female,C-index,6,0.691617,0.6916167224336398,2.78e-07
+Source Data Figure7_OS_Cindex,B9,Smoker,C-index,7,0.823235,0.8232352291549869,-2.29e-07
+Source Data Figure7_OS_Cindex,B10,Non-smoker,C-index,8,0.770223,0.7702230023486417,-2.35e-09
+Source Data Figure7_OS_Cindex,B11,Age < 60,C-index,9,0.791615,0.791614515559209,4.84e-07
+Source Data Figure7_OS_Cindex,B12,Age >= 60,C-index,10,0.684117,0.6841168988591604,1.01e-07
+Source Data Figure7_OS_Cindex,C2,I-II stage,C-index lower,0,0.744908,0.7449080237694724,-2.38e-08
+Source Data Figure7_OS_Cindex,C3,III stage,C-index lower,1,0.790143,0.7901428612819832,1.39e-07
+Source Data Figure7_OS_Cindex,C4,IV stage,C-index lower,2,0.746399,0.746398788362281,2.12e-07
+Source Data Figure7_OS_Cindex,C5,LUAD,C-index lower,3,0.719732,0.7197316968394073,3.03e-07
+Source Data Figure7_OS_Cindex,C6,LUSC,C-index lower,4,0.681204,0.6812037280884872,2.72e-07
+Source Data Figure7_OS_Cindex,C7,Male,C-index lower,5,0.651199,0.6511989040672406,9.59e-08
+Source Data Figure7_OS_Cindex,C8,Female,C-index lower,6,0.671617,0.6716167224336398,2.78e-07
+Source Data Figure7_OS_Cindex,C9,Smoker,C-index lower,7,0.773235,0.773235229154987,-2.29e-07
+Source Data Figure7_OS_Cindex,C10,Non-smoker,C-index lower,8,0.720223,0.7202230023486418,-2.35e-09
+Source Data Figure7_OS_Cindex,C11,Age < 60,C-index lower,9,0.741615,0.7416145155592091,4.84e-07
+Source Data Figure7_OS_Cindex,C12,Age >= 60,C-index lower,10,0.664117,0.6641168988591604,1.01e-07
+Source Data Figure7_OS_Cindex,D2,I-II stage,C-index upper,0,0.774908,0.7749080237694724,-2.38e-08
+Source Data Figure7_OS_Cindex,D3,III stage,C-index upper,1,0.890143,0.8901428612819832,1.39e-07
+Source Data Figure7_OS_Cindex,D4,IV stage,C-index upper,2,0.846399,0.846398788362281,2.12e-07
+Source Data Figure7_OS_Cindex,D5,LUAD,C-index upper,3,0.819732,0.8197316968394073,3.03e-07
+Source Data Figure7_OS_Cindex,D6,LUSC,C-index upper,4,0.731204,0.7312037280884872,2.72e-07
+Source Data Figure7_OS_Cindex,D7,Male,C-index upper,5,0.731199,0.7311989040672405,9.59e-08
+Source Data Figure7_OS_Cindex,D8,Female,C-index upper,6,0.711617,0.7116167224336398,2.78e-07
+Source Data Figure7_OS_Cindex,D9,Smoker,C-index upper,7,0.873235,0.873235229154987,-2.29e-07
+Source Data Figure7_OS_Cindex,D10,Non-smoker,C-index upper,8,0.820223,0.8202230023486418,-2.35e-09
+Source Data Figure7_OS_Cindex,D11,Age < 60,C-index upper,9,0.841615,0.8416145155592091,4.84e-07
+Source Data Figure7_OS_Cindex,D12,Age >= 60,C-index upper,10,0.704117,0.7041168988591604,1.01e-07
+Figure 7b marker (PDF),x = 310.4605 pt,I-II stage,Brier score,0,0.2062168,0.20621780831931538,-1.01e-06
+Figure 7b marker (PDF),x = 331.0730 pt,III stage,Brier score,1,0.2465501,0.24655000144869413,9.86e-08
+Figure 7b marker (PDF),x = 323.2490 pt,IV stage,Brier score,2,0.2312405,0.23123957592679836,9.24e-07
+Figure 7b marker (PDF),x = 318.4790 pt,LUAD,Brier score,3,0.2219069,0.22190609389379257,8.06e-07
+Figure 7b marker (PDF),x = 302.6435 pt,LUSC,Brier score,4,0.190921,0.19092130483097056,-3.05e-07
+Figure 7b marker (PDF),x = 302.6435 pt,Male,Brier score,5,0.190921,0.19091961642353417,1.38e-06
+Figure 7b marker (PDF),x = 299.1400 pt,Female,Brier score,6,0.1840655,0.18406585285177396,-3.53e-07
+Figure 7b marker (PDF),x = 328.0490 pt,Smoker,Brier score,7,0.2406329,0.24063233020424546,5.70e-07
+Figure 7b marker (PDF),x = 318.5670 pt,Non-smoker,Brier score,8,0.2220791,0.22207805082202461,1.05e-06
+Figure 7b marker (PDF),x = 322.3920 pt,Age < 60,Brier score,9,0.2295636,0.22956508044572319,-1.48e-06
+Figure 7b marker (PDF),x = 297.7985 pt,Age >= 60,Brier score,10,0.1814405,0.18144091460070616,-4.15e-07
+Figure 7b marker (PDF),x = 146.5190 pt,I-II stage,C-index,0,0.7549101,0.7549080237694724,2.08e-06
+Figure 7b marker (PDF),x = 159.6960 pt,III stage,C-index,1,0.8401356,0.8401428612819831,-7.26e-06
+Figure 7b marker (PDF),x = 152.9340 pt,IV stage,C-index,2,0.7964008,0.796398788362281,2.01e-06
+Figure 7b marker (PDF),x = 148.8110 pt,LUAD,C-index,3,0.7697342,0.7697316968394072,2.50e-06
+Figure 7b marker (PDF),x = 139.7610 pt,LUSC,C-index,4,0.7112011,0.7112037280884872,-2.63e-06
+Figure 7b marker (PDF),x = 138.2140 pt,Male,C-index,5,0.7011956,0.7011989040672405,-3.30e-06
+Figure 7b marker (PDF),x = 136.7330 pt,Female,C-index,6,0.6916168,0.6916167224336398,7.76e-08
+Figure 7b marker (PDF),x = 157.0830 pt,Smoker,C-index,7,0.8232353,0.8232352291549869,7.08e-08
+Figure 7b marker (PDF),x = 148.8870 pt,Non-smoker,C-index,8,0.7702257,0.7702230023486417,2.70e-06
+Figure 7b marker (PDF),x = 152.1940 pt,Age < 60,C-index,9,0.7916146,0.791614515559209,8.44e-08
+Figure 7b marker (PDF),x = 135.5730 pt,Age >= 60,C-index,10,0.6841142,0.6841168988591604,-2.70e-06
